@@ -46,8 +46,8 @@ A privacy-first, beautifully designed year-in-review experience for Strava athle
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/strava-wrapped.git
-cd strava-wrapped
+git clone https://github.com/LeoMartin-30/strava_wrapped_2025.git
+cd strava_wrapped_2025
 
 # Install dependencies
 npm install
